@@ -24,14 +24,21 @@ Aap is tool ko Windows ya Linux dono me aasani se download kar sakte hain. Niche
 3. Download hone ke baad, `Yogender-os-shield.zip` file par right-click karke use **Extract** (Unzip) kar lein.
 4. Folder ke andar jakar CMD kholein aur aage ke steps follow karein.
 
-### 🐧 METHOD 2: FOR LINUX / KALI LINUX USERS
+### 🐧 METHOD 2: FOR LINUX / KALI LINUX USERS (One-Click Setup)
+
 Apna Terminal kholein aur in commands ko ek-ek karke run karein:
+
 ```bash
 # 1. Tool ko GitHub se clone karein
-git clone [https://github.com/YOUR-USERNAME/Yogender-os-shield.git](https://github.com/YOUR-USERNAME/Yogender-os-shield.git)
-
-# 2. Tool ke folder ke andar jayein
+git clone [https://github.com/YOUR_USERNAME/Yogender-os-shield.git](https://github.com/YOUR_USERNAME/Yogender-os-shield.git)
 cd Yogender-os-shield
+
+# 2. Installer ko permission dein aur run karein
+chmod +x install.sh
+./install.sh
+
+# 3. Tool start karein
+sudo python3 os_shield.py
 
 ## 📢 [SECTION 1] :: ZAROORI LIBRARIES (INSTALLATION)
 
